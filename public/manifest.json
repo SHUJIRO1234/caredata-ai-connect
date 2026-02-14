@@ -1,0 +1,19 @@
+{
+  "name": "CareData-AI Connect",
+  "short_name": "CareData-AI",
+  "description": "介護事業所向けAIクラウドシステム - ケアプラン作成支援・介護記録管理・LIFE連携",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f0f2f5",
+  "theme_color": "#1a2332",
+  "orientation": "any",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "categories": ["medical", "productivity", "business"]
+}
